@@ -4,39 +4,47 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
     <title>The Big Bang Theory</title>
 </head>
 <body>
     <header>
         <nav>
-            <ul>
-                <li>
-                    <a href="/actividad-fanpage-viernes/index.html">Inicio</a>
+            <img src="./img/logo.png" alt="Logo de la serie" class="logo">
+            <ul class="nav-links">
+                <li class="nav-link">
+                    <a href="/actividad-fanpage-viernes/index.html" class="nav-link-text">Inicio</a>
                 </li>
-                <li>
-                    <a href="/actividad-fanpage-viernes/personajes.html">Personajes</a>
+                <li class="nav-link">
+                    <a href="/actividad-fanpage-viernes/personajes.html" class="nav-link-text">Personajes</a>
                 </li>
-                <li>
-                    <a href="/actividad-fanpage-viernes/episodios.html">Episodios</a>
+                <li class="nav-link">
+                    <a href="/actividad-fanpage-viernes/episodios.html" class="nav-link-text">Episodios</a>
                 </li>
-                <li>
-                    <a href="/actividad-fanpage-viernes/contacto.html">Contacto</a>
+                <li class="nav-link">
+                    <a href="/actividad-fanpage-viernes/contacto.html" class="nav-link-text">Contacto</a>
                 </li>
             </ul>
         </nav>
-        <h1>The Big Bang Theory</h1>
+        <h1 class="title">The Big Bang Theory</h1>
     </header>
-    <main>
-        <img src="./img/personaje.png" alt="Yo como personaje de la serie">
-        <p>Esta es la serie actual que estoy viendo con mi novia, me gusta porque es graciosa y su humor es muy bueno</p>
-        <p>Es una serie estadounidense de comedia y ciencia ficción</p>
-        <h3>Sitios sobre la serie</h3>
-        <a href="https://en.wikipedia.org/wiki/The_Big_Bang_Theory/" target="_blank">Historia de la serie</a>
-        <a href="https://www.imdb.com/title/tt0898266/" target="_blank">IMDB</a>
-        <a href="https://youtu.be/WBb3fojgW0Q?si=za_aM6tDL_lVXlKF" target="_blank">Trailer de la serie</a>
+    <main class="main-content">
+        <p class="main-text">Esta es la serie actual que estoy viendo con mi novia, me gusta porque es graciosa y su humor es muy bueno</p>
+        <img src="./img/personaje.png" alt="Yo como personaje de la serie" class="main-image">
+            <p class="main-text">Es una serie estadounidense de comedia y ciencia ficción</p>
+        <h3 class="main-subtitle">Sitios sobre la serie</h3>
+        <div class="links-wrapper">
+            <a href="https://en.wikipedia.org/wiki/The_Big_Bang_Theory/" target="_blank" class="main-link">Historia de la serie</a>
+            <a href="https://www.imdb.com/title/tt0898266/" target="_blank" class="main-link main-space-link">IMDB</a>
+            <a href="https://youtu.be/WBb3fojgW0Q?si=za_aM6tDL_lVXlKF" target="_blank" class="main-link">Trailer de la serie</a>
+        </div>
     </main>
-    <footer>
-        <p>Copyright 2025 - Leandro Rial</p>
+    <footer class="footer">
+        <p class="footer-text">Copyright 2025 - Leandro Rial</p>
     </footer>
 </body>
 </html>

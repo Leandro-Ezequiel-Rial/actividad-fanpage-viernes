@@ -4,41 +4,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/contacto.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
     <title>The Big Bang Theory</title>
 </head>
 <body>
     <header>
         <nav>
-            <ul>
-                <li>
-                    <a href="/actividad-fanpage-viernes/index.html">Inicio</a>
+            <img src="./img/logo.png" alt="Logo de la serie" class="logo">
+            <ul class="nav-links">
+                <li class="nav-link">
+                    <a href="/actividad-fanpage-viernes/index.html" class="nav-link-text">Inicio</a>
                 </li>
-                <li>
-                    <a href="/actividad-fanpage-viernes/personajes.html">Personajes</a>
+                <li class="nav-link">
+                    <a href="/actividad-fanpage-viernes/personajes.html" class="nav-link-text">Personajes</a>
                 </li>
-                <li>
-                    <a href="/actividad-fanpage-viernes/episodios.html">Episodios</a>
+                <li class="nav-link">
+                    <a href="/actividad-fanpage-viernes/episodios.html" class="nav-link-text">Episodios</a>
                 </li>
-                <li>
-                    <a href="/actividad-fanpage-viernes/contacto.html">Contacto</a>
+                <li class="nav-link">
+                    <a href="/actividad-fanpage-viernes/contacto.html" class="nav-link-text">Contacto</a>
                 </li>
             </ul>
         </nav>
-        <h1>Contacto</h1>
+        <h1 class="title">Contacto</h1>
     </header>
-    <main>
-        <form action="mailto:lerial@uade.edu.ar">
-            <label for="nombre">Nombre</label><br>
-            <input type="text" id="nombre" name="nombre"><br>
-            <label for="apellido">Apellido</label><br>
-            <input type="text" id="apellido" name="apellido"><br>
-            <label for="email">Email</label><br>
-            <input type="email" id="email" name="email"><br>
-            <input type="submit" value="Enviar">
+    <main class="main-content">
+        <form action="mailto:lerial@uade.edu.ar" class="form">
+            <label for="nombre" class="label label-no-margin-top">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre" class="input">
+            <label for="apellido" class="label">Apellido</label>
+            <input type="text" id="apellido" name="apellido" placeholder="Ingrese su apellido" class="input">
+            <label for="email" class="label">Email</label>
+            <input type="email" id="email" name="email" placeholder="Ingrese su email" class="input">
+            <label for="message" class="label">Mensaje</label>
+            <textarea id="message" name="message" placeholder="Ingrese su mensaje" class="input textarea"></textarea>
+            <input type="submit" value="Enviar" class="submit-button">
         </form>
     </main>
-    <footer>
-        <p>Copyright 2025 - Leandro Rial</p>
+    <footer class="footer">
+        <p class="footer-text">Copyright 2025 - Leandro Rial</p>
     </footer>
 </body>
 </html>

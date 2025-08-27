@@ -4,51 +4,63 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/episodios.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
     <title>The Big Bang Theory</title>
 </head>
 <body>
     <header>
         <nav>
-            <ul>
-                <li>
-                    <a href="/actividad-fanpage-viernes/index.html">Inicio</a>
+            <img src="./img/logo.png" alt="Logo de la serie" class="logo">
+            <ul class="nav-links">
+                <li class="nav-link">
+                    <a href="/actividad-fanpage-viernes/index.html" class="nav-link-text">Inicio</a>
                 </li>
-                <li>
-                    <a href="/actividad-fanpage-viernes/personajes.html">Personajes</a>
+                <li class="nav-link">
+                    <a href="/actividad-fanpage-viernes/personajes.html" class="nav-link-text">Personajes</a>
                 </li>
-                <li>
-                    <a href="/actividad-fanpage-viernes/episodios.html">Episodios</a>
+                <li class="nav-link">
+                    <a href="/actividad-fanpage-viernes/episodios.html" class="nav-link-text">Episodios</a>
                 </li>
-                <li>
-                    <a href="/actividad-fanpage-viernes/contacto.html">Contacto</a>
+                <li class="nav-link">
+                    <a href="/actividad-fanpage-viernes/contacto.html" class="nav-link-text">Contacto</a>
                 </li>
             </ul>
         </nav>
-        <h1>Episodios</h1>
+        <h1 class="title">Episodios</h1>
     </header>
-    <main>
-        <img src="https://beam-images.warnermediacdn.com/BEAM_LWM_DELIVERABLES/c8ea8e19-cae7-4683-9b62-cdbbed744784/85c5146fee333e2752e80dd23edef3310636fe39.jpg?host=wbd-images.prod-vod.h264.io&partner=beamcom" alt="Imagen de la serie">
-        <h3>Lista de episodios</h3>
-        <ol>
-            <li>
-                <a href="#episodio1">Episodio 1</a>
+    <main class="main-content">
+        <img src="https://beam-images.warnermediacdn.com/BEAM_LWM_DELIVERABLES/c8ea8e19-cae7-4683-9b62-cdbbed744784/85c5146fee333e2752e80dd23edef3310636fe39.jpg?host=wbd-images.prod-vod.h264.io&partner=beamcom" alt="Imagen de la serie" class="main-image">
+        <h3 class="main-subtitle">Lista de episodios</h3>
+        <ol class="episodios-list">
+            <li class="episodio-item">
+                <a href="#episodio1" class="episodio-link">Episodio 1</a>
             </li>
-            <li>
-                <a href="#episodio2">Episodio 2</a>
+            <li class="episodio-item episodio-item-space">
+                <a href="#episodio2" class="episodio-link">Episodio 2</a>
             </li>
-            <li>
-                <a href="#episodio3">Episodio 3</a>
+            <li class="episodio-item">
+                <a href="#episodio3" class="episodio-link">Episodio 3</a>
             </li>
         </ol>
-        <h4 id="episodio1">Episodio 1</h4>
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/hakAG8PlBKQ?si=4vT6zPU0dHdV9zr3" title="Episodio 1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <h4 id="episodio2">Episodio 2</h4>
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/Yg8otQYqs_M?si=NMz3obpd45NCPHk3" title="Episodio 2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <h4 id="episodio3">Episodio 3</h4>
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/NxBWkP-4Rgo?si=d5nglWtdI6ZemHgh" title="Episodio 3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <div class="episodios-container">
+            <h4 id="episodio1" class="episodio-title">Episodio 1</h4>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/hakAG8PlBKQ?si=4vT6zPU0dHdV9zr3" title="Episodio 1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="episodio-video"></iframe>
+        </div>  
+        <div class="episodios-container">
+            <h4 id="episodio2" class="episodio-title">Episodio 2</h4>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/Yg8otQYqs_M?si=NMz3obpd45NCPHk3" title="Episodio 2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="episodio-video"></iframe>
+        </div>
+        <div class="episodios-container">
+            <h4 id="episodio3" class="episodio-title">Episodio 3</h4>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/NxBWkP-4Rgo?si=d5nglWtdI6ZemHgh" title="Episodio 3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="episodio-video"></iframe>
+        </div>
     </main>
-    <footer>
-        <p>Copyright 2025 - Leandro Rial</p>
+    <footer class="footer footer-episodios">
+        <p class="footer-text">Copyright 2025 - Leandro Rial</p>
     </footer>
 </body>
 </html>
