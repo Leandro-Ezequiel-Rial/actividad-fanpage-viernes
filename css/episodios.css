@@ -29,6 +29,10 @@
     display: flex;
 }
 
+.episodio-item {
+    text-align: center;
+}
+
 .episodio-item-space {
     margin: 0 20px;
 }
@@ -65,14 +69,20 @@
     background-color: #7B3F00;
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 650px) {
     .main-image {
         width: 80%;
-        height: 600px;
+        height: 400px;
     }
 
     .episodio-video {
         width: 560px;
         height: 315px;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .main-image {
+        height: 600px;
     }
 }

@@ -34,9 +34,14 @@ nav {
     height: 80px;
 }
 
+nav {
+    display: flex;
+    flex-direction: column;
+}
+
 .nav-links {
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     list-style: none;
     padding: 0;
 }
@@ -74,4 +79,10 @@ nav {
 .footer-text {
     color: #FFFFFF;
     margin: 0;
+}
+
+@media screen and (min-width: 550px) {
+    nav, .nav-links {
+        flex-direction: row;
+    }
 }

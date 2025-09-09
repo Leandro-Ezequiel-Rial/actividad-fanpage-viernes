@@ -31,7 +31,14 @@
     margin: 0;
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 500px) {
+    .main-content img {
+        width: 400px;
+        height: 400px;
+    }
+}
+
+@media screen and (min-width: 1024px) {
     .main-content {
         display: grid;
         row-gap: 20px;
@@ -39,12 +46,12 @@
         padding: 20px;
     }
 
-    .main-content img {
-        width: 400px;
-        height: 400px;
+
+    .personaje-info {
+        height: 100%;
     }
 
-    .personaje-title {
-        margin: 20px 0;
+    .personaje-title, .personaje-text {
+        margin: 20px 0 20px 20px;
     }
 }
